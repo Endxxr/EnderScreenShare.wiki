@@ -5,3 +5,12 @@ Welcome to the beginning of EnderSS Wiki. Here you'll find the full list of feat
 
 The idea of this plugin was born from the need to have a free screenshare plugin that works on every platform and at the same time be powerful and simple to use. 
 
+
+For report a bug or support: 
+> Discord Server: https://discord.gg/PhMbS3jtAJ 
+>
+> Discord: @endxxr
+> 
+> Telegram: @pellicani
+
+To start:
