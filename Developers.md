@@ -24,7 +24,7 @@ The abstract class ``SsPlayer`` is extended by ``SpigotPlayer`` and ``ProxyPlaye
 EnderSS api = EnderSSProvider.getApi();
 ````
 
-##Events
+## Events
 EnderSS API has 3 events for all the 3 platform:
 - ``SsStartEvent`` - Fired when a control starts
 - ``SsEndEvent`` - Fired when a control ends
