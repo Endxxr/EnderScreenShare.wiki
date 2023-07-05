@@ -1,4 +1,4 @@
-### Spigot (Backend)
+# Spigot (Backend)
  
 In this version of the plugin, you can choose whether to use the plugin in proxy mode or not. 
 
@@ -6,12 +6,12 @@ When ``proxy-mode`` is set to ``true`` in ``plugins/EnderSS/spigot.yml``, the pl
 
 When ``proxy-mode`` is set to ``false`` (default) in ``plugins/EnderSS/spigot.yml``, you will be able to start controls only using this plugin but only towards people connected to the same server where the plugin is installed.
 
-#### Requirements
+## Requirements
 
 - Java 11 or higher
 - Spigot 1.8.8 or higher
 
-#### Installation
+## Installation
 - Download the plugin from Spigot or GitHub releases 
 - Put the ```.jar``` file in the plugin folder of your Spigot server 
 - Start or restart your server to generate the plugin's folder
@@ -19,17 +19,17 @@ When ``proxy-mode`` is set to ``false`` (default) in ``plugins/EnderSS/spigot.ym
 - Reload the plugin or eventually restart the server
 - Enjoy!
 
-### Bungeecord / Velocity (Proxy)
+# Bungeecord / Velocity (Proxy)
 
 You can pair this plugin with its Spigot version to have a complete experience.
 
-#### Requirements
+## Requirements
 
 - Java 11 or higher
 - Velocity 3.x.x or any recent Bungeecord version
 - 2 or more Spigot server connected to the proxy
 
-#### Installation
+## Installation
 - Download the plugin from Spigot or GitHub releases 
 - Put the ```.jar``` file in the plugin folder of your Proxy server 
 - Start or restart the proxy to generate the plugin's folder
