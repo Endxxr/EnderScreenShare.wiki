@@ -14,11 +14,6 @@ For report a bug or support:
 > Telegram: @pellicani
 
 
-# Data Collection
-
-The plugin uses [bStats](https://bStats.org) to collect anonymous data about the plugin's usage. You can disable it in ``plugins/bStats/config.yml``.
-
-
 # Features
 ✓ Full of commands and customizable messages
 
@@ -50,3 +45,8 @@ Other plugins that are not required but are recommended to use with EnderSS
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - For placeholders
 - [LiteBans](https://www.spigotmc.org/resources/litebans.3715/) - For automatic ban on quit
 - [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) - For private chat between the player and the staffer
+
+# Data Collection
+
+The plugin uses [bStats](https://bStats.org) to collect anonymous data about the plugin's usage. You can disable it in ``plugins/bStats/config.yml``.
+
