@@ -18,22 +18,22 @@ For report a bug or support:
 
 ✓ Title, Buttons and notifications
 
-✓ Reports
+✓ [Reports](https://github.com/Endxxr/EnderScreenShare/wiki/Features#reports)
 
 ✓ User friendly 
 
 ✓ Lightweight
 
-✓ PlaceholderAPI support
+✓ [Placeholders](https://github.com/Endxxr/EnderScreenShare/wiki/Features#[reports](https://github.com/Endxxr/EnderScreenShare/wiki/Features#placeholderapi-support))
 
-✓ Automatic ban on quit (with LiteBans support)
+✓ [Automatic ban on quit](https://github.com/Endxxr/EnderScreenShare/wiki/Features#ban-on-quit)
 
-✓ Command Blocker when frozen 
+✓ [Command Blocker](https://github.com/Endxxr/EnderScreenShare/wiki/Features#command-blocker)
 
-✓ Automatic teleports at the start and end of the control
+✓ [Automatic teleports at the start and end of the control](https://github.com/Endxxr/EnderScreenShare/wiki/Features#teleports)
 
-✓ Protections for the screenshare world and the player
+✓ [Protections for the screenshare world and the player](https://github.com/Endxxr/EnderScreenShare/wiki/Features#protections)
 
-✓ Private chat between the player and the staffer with LuckPerms support
+✓ [Private chat between the player and the staffer with LuckPerms support](https://github.com/Endxxr/EnderScreenShare/wiki/Features#chat)
 
-✓ Available in both English and Italian language (check lang folder)
+✓ Available in both English and Italian language (check [lang](https://github.com/Endxxr/EnderScreenShare/tree/master/lang) folder)
