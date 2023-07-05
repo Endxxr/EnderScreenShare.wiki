@@ -46,6 +46,6 @@ return ssPlayer.isStaff();
 
 ### Get all online staffers
 ```java
-HashMap<UUD, SsPlauer> stafferMap = api.getPlayersManager().getStaffers();
+HashMap<UUD, SsPlayer> stafferMap = api.getPlayersManager().getStaffers();
 Set<SsPlayer> staffers = stafferMap.keySet();
 ```
