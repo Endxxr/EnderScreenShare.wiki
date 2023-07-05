@@ -37,3 +37,10 @@ For report a bug or support:
 ✓ [Private chat between the player and the staffer with LuckPerms support](https://github.com/Endxxr/EnderScreenShare/wiki/Features#chat)
 
 ✓ Available in both English and Italian language (check [lang](https://github.com/Endxxr/EnderScreenShare/tree/master/lang) folder)
+
+# Soft-Dependencies
+Other plugins that are not required but are recommended to use with EnderSS
+
+- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - For placeholders
+- [LiteBans](https://www.spigotmc.org/resources/litebans.3715/) - For automatic ban on quit
+- [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) - For private chat between the player and the staffer
