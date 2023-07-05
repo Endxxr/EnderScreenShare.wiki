@@ -13,6 +13,12 @@ For report a bug or support:
 > 
 > Telegram: @pellicani
 
+
+# Data Collection
+
+The plugin uses [bStats](https://bStats.org) to collect anonymous data about the plugin's usage. You can disable it in ``plugins/bStats/config.yml``.
+
+
 # Features
 ✓ Full of commands and customizable messages
 
