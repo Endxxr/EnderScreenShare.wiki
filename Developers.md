@@ -24,6 +24,12 @@ The abstract class ``SsPlayer`` is extended by ``SpigotPlayer`` and ``ProxyPlaye
 EnderSS api = EnderSSProvider.getApi();
 ````
 
+##Events
+EnderSS API has 3 events for all the 3 platform:
+- ``SsStartEvent`` - Fired when a control starts
+- ``SsEndEvent`` - Fired when a control ends
+- ``SsChatEvent`` - Fired when a player writes a message in the private chat. Can be cancelled by the user.
+
 ## Examples
 
 ### Start a ScreenShare
