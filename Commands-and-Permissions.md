@@ -1,7 +1,7 @@
 # Commands
 ss | screenshare | control | freeze
 ````
-/ss <player> - enderss.ss - Start a control on a player
+/ss <player> - enderss.ss + enderss.control - Start a control on a player
 ````
 enderss | enderscreenshare | ssplugin | endersettings [all the commands on Spigot have an "s" prefix]
 ````
@@ -41,6 +41,7 @@ Remember that all staffers need the permission ``enderss.staff`` !
 | Permission                |                              Description                               |
 |:--------------------------|:----------------------------------------------------------------------:|
 | enderss.staff             | Gives automatically all the needed permission to perform a screenshare |
+| enderss.control           |                   Permission to start a screenshare [Required]         |
 | enderss.settings.reload   |                   Reload the plugin's configuration                    |
 | enderss.settings.setspawn |                Set the spawn on the screenshare server                 |
 | enderss.settings.version  |                       Show the plugin's version                        |
